@@ -1,0 +1,66 @@
+<html>
+<head>
+    <title>Library Membership Form</title>
+</head>
+<body>
+
+    <h2>Library Membership Form</h2>
+
+    <form action="#" method="post">
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" required>
+        <br><br>
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone">
+        <br><br>
+
+        <!-- Membership Type -->
+        <label>Membership Type:</label><br>
+        <input type="radio" id="student" name="membership" value="Student">
+        <label for="student">Student</label>
+
+        <input type="radio" id="staff" name="membership" value="Staff">
+        <label for="staff">Staff</label>
+
+        <input type="radio" id="public" name="membership" value="Public">
+        <label for="public">Public</label>
+        <br><br>
+
+        <!-- Preferred Genres -->
+        <label>Preferred Genres:</label><br>
+        <input type="checkbox" id="fiction" name="genre" value="Fiction">
+        <label for="fiction">Fiction</label>
+
+        <input type="checkbox" id="science" name="genre" value="Science">
+        <label for="science">Science</label>
+
+        <input type="checkbox" id="history" name="genre" value="History">
+        <label for="history">History</label>
+        <br><br>
+
+        <!-- Country -->
+        <label for="country">Country:</label>
+        <select id="country" name="country">
+            <option value="">--Select Country--</option>
+            <option value="Kenya">Kenya</option>
+            <option value="Uganda">Uganda</option>
+            <option value="Tanzania">Tanzania</option>
+            <option value="Rwanda">Rwanda</option>
+        </select>
+        <br><br>
+
+        <!-- Comments -->
+        <label for="comments">Comments:</label><br>
+        <textarea id="comments" name="comments" rows="4" cols="40"></textarea>
+        <br><br>
+
+        <!-- Buttons -->
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+</body>
+</html>
