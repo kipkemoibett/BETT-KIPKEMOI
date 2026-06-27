@@ -1,0 +1,14 @@
+body{
+    background-color: aqua;
+}
+#heading1{
+    color: red;
+    text-align: center;
+    text-shadow: 0rex;
+    text-underline-position: below;
+    -ms-text-combine-horizontal: inherit;
+}
+#heading2{
+   color: brown;
+   text-emphasis-style: bold;
+}
